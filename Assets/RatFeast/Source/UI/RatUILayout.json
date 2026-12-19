@@ -1,0 +1,4425 @@
+{
+ "reference": [
+  1920,
+  1080
+ ],
+ "items": [
+  {
+   "n": "Tints",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": true
+  },
+  {
+   "n": "Tints/Cold",
+   "t": "image",
+   "s": "",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#5a78bf00",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "Tints/Danger",
+   "t": "image",
+   "s": "fx:Vignette",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#ff663300",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "Tints/Hiding",
+   "t": "image",
+   "s": "fx:Vignette",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#000000e6",
+   "on": false,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "HUD/Dot",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    8,
+    8
+   ],
+   "c": "#fff4dcbf",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Task",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    28,
+    -28
+   ],
+   "sz": [
+    660,
+    168
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Task/Tick",
+   "t": "image",
+   "s": "Checkbox2_unchecked",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    70,
+    -30
+   ],
+   "sz": [
+    44,
+    47
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Task/Progress",
+   "t": "text",
+   "txt": "Act One: Inside the Walls  3/23",
+   "f": "body",
+   "fs": 22,
+   "col": "#8a5a2a",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    128,
+    -24
+   ],
+   "sz": [
+    500,
+    32
+   ]
+  },
+  {
+   "n": "HUD/Task/Text",
+   "t": "text",
+   "txt": "Find Scraps at the dare run",
+   "f": "head",
+   "fs": 31,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    128,
+    -58
+   ],
+   "sz": [
+    500,
+    96
+   ]
+  },
+  {
+   "n": "HUD/Task/NewTag",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0,
+    0
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    110,
+    8
+   ],
+   "sz": [
+    420,
+    54
+   ],
+   "bs": 3.2,
+   "c": "#f08a24",
+   "on": true
+  },
+  {
+   "n": "HUD/Task/NewTag/Text",
+   "t": "text",
+   "txt": "New task from Grandpa Whiskers",
+   "f": "head",
+   "fs": 22,
+   "col": "#fff4dc",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    14,
+    6,
+    14,
+    10
+   ]
+  },
+  {
+   "n": "HUD/Clock",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    1,
+    1
+   ],
+   "pv": [
+    1,
+    1
+   ],
+   "pos": [
+    -28,
+    -28
+   ],
+   "sz": [
+    330,
+    132
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Clock/Day",
+   "t": "text",
+   "txt": "Saturday",
+   "f": "body",
+   "fs": 24,
+   "col": "#8a5a2a",
+   "al": "UC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    26,
+    -20
+   ],
+   "sz": [
+    240,
+    34
+   ]
+  },
+  {
+   "n": "HUD/Clock/Time",
+   "t": "text",
+   "txt": "7:42 am",
+   "f": "head",
+   "fs": 46,
+   "col": "#4a2817",
+   "al": "UC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    26,
+    -52
+   ],
+   "sz": [
+    240,
+    60
+   ]
+  },
+  {
+   "n": "HUD/Status",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -28
+   ],
+   "sz": [
+    440,
+    92
+   ],
+   "bs": 2.6,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Status/Label",
+   "t": "text",
+   "txt": "BACKFIRE",
+   "f": "head",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "ML",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    40,
+    2
+   ],
+   "sz": [
+    180,
+    50
+   ]
+  },
+  {
+   "n": "HUD/Status/Icon1",
+   "t": "image",
+   "s": "Heart",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    226,
+    2
+   ],
+   "sz": [
+    54,
+    50
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Status/Icon2",
+   "t": "image",
+   "s": "Heart",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    290,
+    2
+   ],
+   "sz": [
+    54,
+    50
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Status/Icon3",
+   "t": "image",
+   "s": "Heart",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    354,
+    2
+   ],
+   "sz": [
+    54,
+    50
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Toast",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -140
+   ],
+   "sz": [
+    880,
+    80
+   ],
+   "bs": 2.8,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "HUD/Toast/Text",
+   "t": "text",
+   "txt": "Crunch!",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    30,
+    8,
+    30,
+    14
+   ]
+  },
+  {
+   "n": "HUD/Prompt",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    300
+   ],
+   "sz": [
+    720,
+    92
+   ],
+   "bs": 2.6,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "HUD/Prompt/Key",
+   "t": "panel",
+   "s": "SquareButton1_wood",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    22,
+    4
+   ],
+   "sz": [
+    78,
+    74
+   ],
+   "bs": 3,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Prompt/Key/Key",
+   "t": "text",
+   "txt": "E",
+   "f": "head",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    4,
+    6,
+    4,
+    12
+   ]
+  },
+  {
+   "n": "HUD/Prompt/Text",
+   "t": "text",
+   "txt": "Talk to Grandpa Whiskers",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "ML",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    118,
+    10,
+    30,
+    14
+   ]
+  },
+  {
+   "n": "HUD/Hint",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    0,
+    0
+   ],
+   "pv": [
+    0,
+    0
+   ],
+   "pos": [
+    28,
+    300
+   ],
+   "sz": [
+    560,
+    200
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "HUD/Hint/Key",
+   "t": "panel",
+   "s": "SquareButton1_wood",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    68,
+    -22
+   ],
+   "sz": [
+    78,
+    74
+   ],
+   "bs": 3,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Hint/Key/Key",
+   "t": "text",
+   "txt": "C",
+   "f": "head",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    4,
+    6,
+    4,
+    12
+   ]
+  },
+  {
+   "n": "HUD/Hint/Text",
+   "t": "text",
+   "txt": "Press C to crouch, again to stand. Crouching is quieter and fits under low walls.",
+   "f": "body",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    156,
+    18,
+    26,
+    22
+   ]
+  },
+  {
+   "n": "HUD/Dialogue",
+   "t": "panel",
+   "s": "WoodenContainer1",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    -20,
+    28
+   ],
+   "sz": [
+    820,
+    240
+   ],
+   "bs": 1.6,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "HUD/Dialogue/Frame",
+   "t": "panel",
+   "s": "ItemSlotSelected1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    28,
+    -6
+   ],
+   "sz": [
+    160,
+    172
+   ],
+   "bs": 1.6,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Dialogue/Frame/Face",
+   "t": "image",
+   "s": "",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": true,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Dialogue/Frame/Initial",
+   "t": "text",
+   "txt": "",
+   "f": "head",
+   "fs": 80,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "n": "HUD/Dialogue/NamePlate",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    210,
+    -4
+   ],
+   "sz": [
+    340,
+    64
+   ],
+   "bs": 3.0,
+   "c": "#7a4a2a",
+   "on": true
+  },
+  {
+   "n": "HUD/Dialogue/NamePlate/Name",
+   "t": "text",
+   "txt": "Grandpa Whiskers",
+   "f": "head",
+   "fs": 30,
+   "col": "#fff4dc",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    20,
+    6,
+    20,
+    10
+   ]
+  },
+  {
+   "n": "HUD/Dialogue/Line",
+   "t": "text",
+   "txt": "Morning, baby girl. Come sit with your old Grandpa a minute.",
+   "f": "body",
+   "fs": 29,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    214,
+    30,
+    60,
+    50
+   ]
+  },
+  {
+   "n": "HUD/Dialogue/Next",
+   "t": "image",
+   "s": "ArrowRight",
+   "a": [
+    1,
+    0
+   ],
+   "pv": [
+    1,
+    0
+   ],
+   "pos": [
+    -36,
+    34
+   ],
+   "sz": [
+    24,
+    52
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Dialogue/NextKey",
+   "t": "text",
+   "txt": "E",
+   "f": "head",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "MR",
+   "sh": false,
+   "on": true,
+   "a": [
+    1,
+    0
+   ],
+   "pv": [
+    1,
+    0
+   ],
+   "pos": [
+    -70,
+    36
+   ],
+   "sz": [
+    60,
+    48
+   ]
+  },
+  {
+   "n": "HUD/Marker",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    150,
+    56
+   ],
+   "bs": 4.0,
+   "c": "#ffffffe6",
+   "on": false
+  },
+  {
+   "n": "HUD/Marker/Text",
+   "t": "text",
+   "txt": "1.2 m",
+   "f": "head",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    4,
+    10,
+    10
+   ]
+  },
+  {
+   "n": "HUD/Marker/Arrow",
+   "t": "image",
+   "s": "ArrowUp",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -2
+   ],
+   "sz": [
+    40,
+    22
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 180
+  },
+  {
+   "n": "HUD/Badge",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    360,
+    112
+   ],
+   "bs": 2.6,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "HUD/Badge/Word",
+   "t": "text",
+   "txt": "Cat: Curious",
+   "f": "head",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    96,
+    -16
+   ],
+   "sz": [
+    250,
+    40
+   ]
+  },
+  {
+   "n": "HUD/Badge/Bar",
+   "t": "panel",
+   "s": "InventoryHotbar",
+   "a": [
+    0,
+    0
+   ],
+   "pv": [
+    0,
+    0
+   ],
+   "pos": [
+    96,
+    18
+   ],
+   "sz": [
+    240,
+    34
+   ],
+   "bs": 3.0,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Badge/Bar/Fill",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    12,
+    0
+   ],
+   "sz": [
+    120,
+    14
+   ],
+   "c": "#f08a24",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Shaker",
+   "t": "panel",
+   "s": "InventoryHotbar",
+   "a": [
+    1,
+    0
+   ],
+   "pv": [
+    1,
+    0
+   ],
+   "pos": [
+    -24,
+    28
+   ],
+   "sz": [
+    530,
+    120
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "HUD/Shaker/NamePlate",
+   "t": "panel",
+   "s": "RoundButton2_white",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    -12
+   ],
+   "sz": [
+    480,
+    62
+   ],
+   "bs": 3.0,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Shaker/NamePlate/Name",
+   "t": "text",
+   "txt": "Onion Power",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "ML",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    34,
+    6,
+    180,
+    10
+   ]
+  },
+  {
+   "n": "HUD/Shaker/NamePlate/Spark1",
+   "t": "image",
+   "s": "Bolt",
+   "a": [
+    1,
+    0.5
+   ],
+   "pv": [
+    1,
+    0.5
+   ],
+   "pos": [
+    -126,
+    2
+   ],
+   "sz": [
+    36,
+    46
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Shaker/NamePlate/Spark2",
+   "t": "image",
+   "s": "Bolt",
+   "a": [
+    1,
+    0.5
+   ],
+   "pv": [
+    1,
+    0.5
+   ],
+   "pos": [
+    -80,
+    2
+   ],
+   "sz": [
+    36,
+    46
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Shaker/NamePlate/Spark3",
+   "t": "image",
+   "s": "Bolt",
+   "a": [
+    1,
+    0.5
+   ],
+   "pv": [
+    1,
+    0.5
+   ],
+   "pos": [
+    -34,
+    2
+   ],
+   "sz": [
+    36,
+    46
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "HUD/Shaker/Slot1",
+   "t": "panel",
+   "s": "ItemSlot1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    32,
+    -2
+   ],
+   "sz": [
+    84,
+    90
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Shaker/Slot1/Color",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    38,
+    38
+   ],
+   "c": "#d6a8ff",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot1/Number",
+   "t": "text",
+   "txt": "1",
+   "f": "head",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "LC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    60,
+    30
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot2",
+   "t": "panel",
+   "s": "ItemSlot1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    128,
+    -2
+   ],
+   "sz": [
+    84,
+    90
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Shaker/Slot2/Color",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    38,
+    38
+   ],
+   "c": "#d6a8ff",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot2/Number",
+   "t": "text",
+   "txt": "2",
+   "f": "head",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "LC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    60,
+    30
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot3",
+   "t": "panel",
+   "s": "ItemSlot1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    224,
+    -2
+   ],
+   "sz": [
+    84,
+    90
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Shaker/Slot3/Color",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    38,
+    38
+   ],
+   "c": "#d6a8ff",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot3/Number",
+   "t": "text",
+   "txt": "3",
+   "f": "head",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "LC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    60,
+    30
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot4",
+   "t": "panel",
+   "s": "ItemSlot1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    320,
+    -2
+   ],
+   "sz": [
+    84,
+    90
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Shaker/Slot4/Color",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    38,
+    38
+   ],
+   "c": "#d6a8ff",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot4/Number",
+   "t": "text",
+   "txt": "4",
+   "f": "head",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "LC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    60,
+    30
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot5",
+   "t": "panel",
+   "s": "ItemSlot1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    416,
+    -2
+   ],
+   "sz": [
+    84,
+    90
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "HUD/Shaker/Slot5/Color",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    38,
+    38
+   ],
+   "c": "#d6a8ff",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Slot5/Number",
+   "t": "text",
+   "txt": "5",
+   "f": "head",
+   "fs": 24,
+   "col": "#4a2817",
+   "al": "LC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "sz": [
+    60,
+    30
+   ]
+  },
+  {
+   "n": "HUD/Shaker/Effects",
+   "t": "text",
+   "txt": "",
+   "f": "head",
+   "fs": 22,
+   "col": "#4a2817",
+   "al": "MR",
+   "sh": false,
+   "on": true,
+   "a": [
+    1,
+    1
+   ],
+   "pv": [
+    1,
+    0
+   ],
+   "pos": [
+    -20,
+    70
+   ],
+   "sz": [
+    400,
+    30
+   ]
+  },
+  {
+   "n": "Tasks",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Tasks/Shade",
+   "t": "panel",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#1c130c99",
+   "on": true
+  },
+  {
+   "n": "Tasks/Card",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    1440,
+    860
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Tasks/Card/Header",
+   "t": "text",
+   "txt": "Tasks & Recipe",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    1360,
+    78
+   ]
+  },
+  {
+   "n": "Tasks/Card/TasksTitle",
+   "t": "text",
+   "txt": "TASKS",
+   "f": "head",
+   "fs": 30,
+   "col": "#8a5a2a",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    70,
+    -110
+   ],
+   "sz": [
+    600,
+    40
+   ]
+  },
+  {
+   "n": "Tasks/Card/TasksText",
+   "t": "text",
+   "txt": "",
+   "f": "body",
+   "fs": 25,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    70,
+    -160
+   ],
+   "sz": [
+    620,
+    620
+   ]
+  },
+  {
+   "n": "Tasks/Card/Page",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    1,
+    1
+   ],
+   "pv": [
+    1,
+    1
+   ],
+   "pos": [
+    -50,
+    -100
+   ],
+   "sz": [
+    640,
+    700
+   ],
+   "bs": 1.6,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Tasks/Card/Page/Title",
+   "t": "text",
+   "txt": "NANA PEARL'S CURRY WITH RICE & PEAS",
+   "f": "head",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    90,
+    -30
+   ],
+   "sz": [
+    520,
+    70
+   ]
+  },
+  {
+   "n": "Tasks/Card/Page/Text",
+   "t": "text",
+   "txt": "",
+   "f": "body",
+   "fs": 25,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    90,
+    -110
+   ],
+   "sz": [
+    520,
+    560
+   ]
+  },
+  {
+   "n": "Tasks/Card/Footer",
+   "t": "text",
+   "txt": "Tab closes this",
+   "f": "body",
+   "fs": 22,
+   "col": "#8a5a2a",
+   "al": "LC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    30
+   ],
+   "sz": [
+    600,
+    34
+   ]
+  },
+  {
+   "n": "Story",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Story/Back",
+   "t": "button",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#0d0906ff",
+   "on": true,
+   "plainbutton": true
+  },
+  {
+   "n": "Story/Frame",
+   "t": "panel",
+   "s": "WoodenContainer1",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    120
+   ],
+   "sz": [
+    1240,
+    720
+   ],
+   "bs": 1.3,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Story/Frame/Art",
+   "t": "image",
+   "s": "art:Story_city",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": true,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "Story/Words",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    70
+   ],
+   "sz": [
+    1300,
+    180
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Story/Words/Text",
+   "t": "text",
+   "txt": "Saturday morning in an old brownstone. Inside the walls, a family of rats wakes up hungry.",
+   "f": "body",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    110,
+    20,
+    50,
+    24
+   ]
+  },
+  {
+   "n": "Story/Dots",
+   "t": "text",
+   "txt": "",
+   "f": "head",
+   "fs": 30,
+   "col": "#f2c94c",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    258
+   ],
+   "sz": [
+    400,
+    40
+   ]
+  },
+  {
+   "n": "Story/Continue",
+   "t": "text",
+   "txt": "Click or press E to continue",
+   "f": "body",
+   "fs": 22,
+   "col": "#f2c94c",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    22
+   ],
+   "sz": [
+    600,
+    36
+   ]
+  },
+  {
+   "n": "Pause",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Pause/Shade",
+   "t": "panel",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#1c130cd9",
+   "on": true
+  },
+  {
+   "n": "Pause/Title",
+   "t": "text",
+   "txt": "PAUSED",
+   "f": "head",
+   "fs": 76,
+   "col": "#fff4dc",
+   "al": "ML",
+   "sh": true,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    70,
+    -40
+   ],
+   "sz": [
+    500,
+    100
+   ]
+  },
+  {
+   "n": "Pause/Nav",
+   "t": "panel",
+   "s": "WoodenContainer1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -50
+   ],
+   "sz": [
+    460,
+    860
+   ],
+   "bs": 1.4,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Resume",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -70
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Resume/Label",
+   "t": "text",
+   "txt": "Resume",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Controls",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -158
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Controls/Label",
+   "t": "text",
+   "txt": "Controls",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Tasks",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -246
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Tasks/Label",
+   "t": "text",
+   "txt": "Tasks",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Recipe",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -334
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Recipe/Label",
+   "t": "text",
+   "txt": "Recipe",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Shakers",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -422
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Shakers/Label",
+   "t": "text",
+   "txt": "Shakers",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Settings",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -510
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Settings/Label",
+   "t": "text",
+   "txt": "Settings",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Credits",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -598
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Credits/Label",
+   "t": "text",
+   "txt": "Credits",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Restartlevel",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -686
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Restartlevel/Label",
+   "t": "text",
+   "txt": "Restart level",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Nav/Titlescreen",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -774
+   ],
+   "sz": [
+    380,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Nav/Titlescreen/Label",
+   "t": "text",
+   "txt": "Title screen",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Pause/Pane",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    1,
+    0.5
+   ],
+   "pv": [
+    1,
+    0.5
+   ],
+   "pos": [
+    -70,
+    -50
+   ],
+   "sz": [
+    1260,
+    860
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Pause/Pane/Header",
+   "t": "text",
+   "txt": "Controls",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    1180,
+    78
+   ]
+  },
+  {
+   "n": "Pause/Pane/Body",
+   "t": "text",
+   "txt": "",
+   "f": "body",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    70,
+    -110
+   ],
+   "sz": [
+    1090,
+    700
+   ]
+  },
+  {
+   "n": "Settings",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Settings/Shade",
+   "t": "panel",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#1c130cb3",
+   "on": true
+  },
+  {
+   "n": "Settings/Card",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    780,
+    760
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Settings/Card/Header",
+   "t": "text",
+   "txt": "Settings",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    700,
+    78
+   ]
+  },
+  {
+   "n": "Settings/Card/SensLabel",
+   "t": "text",
+   "txt": "Look speed",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "ML",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -130
+   ],
+   "sz": [
+    300,
+    60
+   ]
+  },
+  {
+   "n": "Settings/Card/Sens",
+   "t": "slider",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    330,
+    -130
+   ],
+   "sz": [
+    360,
+    56
+   ]
+  },
+  {
+   "n": "Settings/Card/VolumeLabel",
+   "t": "text",
+   "txt": "Volume",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "ML",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -210
+   ],
+   "sz": [
+    300,
+    60
+   ]
+  },
+  {
+   "n": "Settings/Card/Volume",
+   "t": "slider",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    330,
+    -210
+   ],
+   "sz": [
+    360,
+    56
+   ]
+  },
+  {
+   "n": "Settings/Card/BrightLabel",
+   "t": "text",
+   "txt": "Brightness",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "ML",
+   "sh": false,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -290
+   ],
+   "sz": [
+    300,
+    60
+   ]
+  },
+  {
+   "n": "Settings/Card/Bright",
+   "t": "slider",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    330,
+    -290
+   ],
+   "sz": [
+    360,
+    56
+   ]
+  },
+  {
+   "n": "Settings/Card/Invert",
+   "t": "toggle",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -380
+   ],
+   "sz": [
+    620,
+    64
+   ],
+   "label": "Invert look up and down"
+  },
+  {
+   "n": "Settings/Card/Cones",
+   "t": "toggle",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -460
+   ],
+   "sz": [
+    620,
+    64
+   ],
+   "label": "Show watchers' view cones"
+  },
+  {
+   "n": "Settings/Card/Ripples",
+   "t": "toggle",
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    60,
+    -540
+   ],
+   "sz": [
+    620,
+    64
+   ],
+   "label": "Show noise ripples"
+  },
+  {
+   "n": "Settings/Card/Back",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    80
+   ],
+   "sz": [
+    300,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Settings/Card/Back/Label",
+   "t": "text",
+   "txt": "Back",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Title/Picture",
+   "t": "image",
+   "s": "art:Story_family",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": false,
+   "cover": true,
+   "rot": 0
+  },
+  {
+   "n": "Title/Shade",
+   "t": "image",
+   "s": "fx:Vignette",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#1c130cff",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "Title/Logo",
+   "t": "text",
+   "txt": "RAT FEAST",
+   "f": "head",
+   "fs": 150,
+   "col": "#fff4dc",
+   "al": "ML",
+   "sh": true,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    80,
+    -40
+   ],
+   "sz": [
+    1100,
+    180
+   ]
+  },
+  {
+   "n": "Title/Tagline",
+   "t": "text",
+   "txt": "A Sunday-dinner heist, told from inside the walls.",
+   "f": "body",
+   "fs": 34,
+   "col": "#fff4dc",
+   "al": "ML",
+   "sh": true,
+   "on": true,
+   "a": [
+    0,
+    1
+   ],
+   "pv": [
+    0,
+    1
+   ],
+   "pos": [
+    88,
+    -215
+   ],
+   "sz": [
+    1100,
+    56
+   ]
+  },
+  {
+   "n": "Title/Menu",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    360,
+    -110
+   ],
+   "sz": [
+    560,
+    650
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Header",
+   "t": "text",
+   "txt": "Main Menu",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    480,
+    78
+   ]
+  },
+  {
+   "n": "Title/Menu/Continue",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -132
+   ],
+   "sz": [
+    440,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Continue/Label",
+   "t": "text",
+   "txt": "Continue",
+   "f": "head",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Menu/Newgame",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -218
+   ],
+   "sz": [
+    440,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Newgame/Label",
+   "t": "text",
+   "txt": "New game",
+   "f": "head",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Menu/Chapters",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -304
+   ],
+   "sz": [
+    440,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Chapters/Label",
+   "t": "text",
+   "txt": "Chapters",
+   "f": "head",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Menu/Settings",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -390
+   ],
+   "sz": [
+    440,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Settings/Label",
+   "t": "text",
+   "txt": "Settings",
+   "f": "head",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Menu/Credits",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -476
+   ],
+   "sz": [
+    440,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Credits/Label",
+   "t": "text",
+   "txt": "Credits",
+   "f": "head",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Menu/Quit",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -562
+   ],
+   "sz": [
+    440,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Menu/Quit/Label",
+   "t": "text",
+   "txt": "Quit",
+   "f": "head",
+   "fs": 32,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Chapters",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    400,
+    -110
+   ],
+   "sz": [
+    640,
+    700
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "Title/Chapters/Header",
+   "t": "text",
+   "txt": "Chapters",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    560,
+    78
+   ]
+  },
+  {
+   "n": "Title/Chapters/Chapter1",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -132
+   ],
+   "sz": [
+    540,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Chapters/Chapter1/Label",
+   "t": "text",
+   "txt": "1  Inside the Walls",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Chapters/Chapter2",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -218
+   ],
+   "sz": [
+    540,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Chapters/Chapter2/Label",
+   "t": "text",
+   "txt": "2  The Corner Apartment",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Chapters/Chapter3",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -304
+   ],
+   "sz": [
+    540,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Chapters/Chapter3/Label",
+   "t": "text",
+   "txt": "3  The Corner Shop",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Chapters/Chapter4",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -390
+   ],
+   "sz": [
+    540,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Chapters/Chapter4/Label",
+   "t": "text",
+   "txt": "4  The Restaurant",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Chapters/Chapter5",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -476
+   ],
+   "sz": [
+    540,
+    76
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Chapters/Chapter5/Label",
+   "t": "text",
+   "txt": "5  The Feast",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Chapters/Back",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    70
+   ],
+   "sz": [
+    280,
+    74
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Chapters/Back/Label",
+   "t": "text",
+   "txt": "Back",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Credits",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    530,
+    -110
+   ],
+   "sz": [
+    900,
+    700
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": false
+  },
+  {
+   "n": "Title/Credits/Header",
+   "t": "text",
+   "txt": "Credits",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    820,
+    78
+   ]
+  },
+  {
+   "n": "Title/Credits/Text",
+   "t": "text",
+   "txt": "RAT FEAST\nA PSCP Game Jam 2026 game.\n\nMenus: Cozy UI Pack by dobo_ui.\nFood models: the Tiny Treats packs.\nFonts: Fredoka and Nunito (SIL Open Font License).\nAll sounds and music are made from code.\n\nFor Nana Pearl, and every family that cooks together on Sunday.",
+   "f": "body",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "UC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -110
+   ],
+   "sz": [
+    780,
+    460
+   ]
+  },
+  {
+   "n": "Title/Credits/Back",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    70
+   ],
+   "sz": [
+    280,
+    74
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Title/Credits/Back/Label",
+   "t": "text",
+   "txt": "Back",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Title/Keys",
+   "t": "text",
+   "txt": "WASD move  \u00b7  Mouse look  \u00b7  Space jump  \u00b7  C crouch  \u00b7  E use  \u00b7  R shaker  \u00b7  Click shake  \u00b7  Tab tasks  \u00b7  Esc pause",
+   "f": "body",
+   "fs": 22,
+   "col": "#fff4dc",
+   "al": "LC",
+   "sh": true,
+   "on": true,
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0
+   ],
+   "pos": [
+    0,
+    20
+   ],
+   "sz": [
+    1800,
+    40
+   ]
+  },
+  {
+   "n": "End",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "End/Shade",
+   "t": "panel",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#140d08ff",
+   "on": true
+  },
+  {
+   "n": "End/Card",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    1560,
+    880
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "End/Card/Header",
+   "t": "text",
+   "txt": "The End",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    1480,
+    78
+   ]
+  },
+  {
+   "n": "End/Card/ArtFrame",
+   "t": "panel",
+   "s": "ItemSlotSelected1",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    70,
+    -20
+   ],
+   "sz": [
+    640,
+    460
+   ],
+   "bs": 1.0,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "End/Card/ArtFrame/Art",
+   "t": "image",
+   "s": "art:Story_sunday",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#ffffff",
+   "on": true,
+   "preserve": true,
+   "cover": false,
+   "rot": 0
+  },
+  {
+   "n": "End/Card/Band",
+   "t": "text",
+   "txt": "THE END",
+   "f": "head",
+   "fs": 26,
+   "col": "#8a5a2a",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    1,
+    1
+   ],
+   "pv": [
+    1,
+    1
+   ],
+   "pos": [
+    -70,
+    -110
+   ],
+   "sz": [
+    740,
+    40
+   ]
+  },
+  {
+   "n": "End/Card/Title",
+   "t": "text",
+   "txt": "Sunday night",
+   "f": "head",
+   "fs": 70,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    1,
+    1
+   ],
+   "pv": [
+    1,
+    1
+   ],
+   "pos": [
+    -70,
+    -150
+   ],
+   "sz": [
+    740,
+    90
+   ]
+  },
+  {
+   "n": "End/Card/Story",
+   "t": "text",
+   "txt": "",
+   "f": "body",
+   "fs": 26,
+   "col": "#4a2817",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    1,
+    1
+   ],
+   "pv": [
+    1,
+    1
+   ],
+   "pos": [
+    -70,
+    -250
+   ],
+   "sz": [
+    740,
+    380
+   ]
+  },
+  {
+   "n": "End/Card/Stats",
+   "t": "text",
+   "txt": "",
+   "f": "head",
+   "fs": 24,
+   "col": "#8a5a2a",
+   "al": "UL",
+   "sh": false,
+   "on": true,
+   "a": [
+    1,
+    0
+   ],
+   "pv": [
+    1,
+    0
+   ],
+   "pos": [
+    -70,
+    170
+   ],
+   "sz": [
+    740,
+    40
+   ]
+  },
+  {
+   "n": "End/Card/Again",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    1,
+    0
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    -610,
+    90
+   ],
+   "sz": [
+    460,
+    80
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "End/Card/Again/Label",
+   "t": "text",
+   "txt": "Play again from the start",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "End/Card/ToTitle",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    1,
+    0
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    -200,
+    90
+   ],
+   "sz": [
+    300,
+    80
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "End/Card/ToTitle/Label",
+   "t": "text",
+   "txt": "Title screen",
+   "f": "head",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Loading",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Loading/Shade",
+   "t": "panel",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#1c130cff",
+   "on": true
+  },
+  {
+   "n": "Loading/Name",
+   "t": "text",
+   "txt": "Act One: Inside the Walls",
+   "f": "head",
+   "fs": 84,
+   "col": "#fff4dc",
+   "al": "MC",
+   "sh": true,
+   "on": true,
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    170
+   ],
+   "sz": [
+    1600,
+    120
+   ]
+  },
+  {
+   "n": "Loading/Tip",
+   "t": "panel",
+   "s": "NoteContainerSimple",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -30
+   ],
+   "sz": [
+    1150,
+    200
+   ],
+   "bs": 1.8,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Loading/Tip/Text",
+   "t": "text",
+   "txt": "Rugs and blankets are soft. Footsteps are quieter on them.",
+   "f": "body",
+   "fs": 31,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    110,
+    20,
+    50,
+    24
+   ]
+  },
+  {
+   "n": "Loading/Bar",
+   "t": "panel",
+   "s": "InventoryHotbar",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -240
+   ],
+   "sz": [
+    900,
+    70
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Loading/Bar/Fill",
+   "t": "panel",
+   "s": "",
+   "a": [
+    0,
+    0.5
+   ],
+   "pv": [
+    0,
+    0.5
+   ],
+   "pos": [
+    24,
+    0
+   ],
+   "sz": [
+    420,
+    26
+   ],
+   "c": "#f08a24",
+   "on": true,
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "n": "Loading/Word",
+   "t": "text",
+   "txt": "Loading...",
+   "f": "body",
+   "fs": 24,
+   "col": "#fff4dc",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    -310
+   ],
+   "sz": [
+    400,
+    40
+   ]
+  },
+  {
+   "n": "Error",
+   "t": "group",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "on": false
+  },
+  {
+   "n": "Error/Shade",
+   "t": "panel",
+   "s": "",
+   "a": "fill",
+   "m": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "c": "#1c130cff",
+   "on": true
+  },
+  {
+   "n": "Error/Card",
+   "t": "panel",
+   "s": "CardRegular1_wood",
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    1100,
+    600
+   ],
+   "bs": 1.1,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Error/Card/Header",
+   "t": "text",
+   "txt": "Something went wrong",
+   "f": "head",
+   "fs": 40,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    1
+   ],
+   "pv": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0,
+    -6
+   ],
+   "sz": [
+    1020,
+    78
+   ]
+  },
+  {
+   "n": "Error/Card/Text",
+   "t": "text",
+   "txt": "",
+   "f": "body",
+   "fs": 28,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": [
+    0.5,
+    0.5
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    20
+   ],
+   "sz": [
+    960,
+    300
+   ]
+  },
+  {
+   "n": "Error/Card/Back",
+   "t": "button",
+   "s": "SquareButton2_wood",
+   "a": [
+    0.5,
+    0
+   ],
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    70
+   ],
+   "sz": [
+    400,
+    78
+   ],
+   "bs": 2.2,
+   "c": "#ffffff",
+   "on": true
+  },
+  {
+   "n": "Error/Card/Back/Label",
+   "t": "text",
+   "txt": "Back to the title",
+   "f": "head",
+   "fs": 30,
+   "col": "#4a2817",
+   "al": "MC",
+   "sh": false,
+   "on": true,
+   "a": "fill",
+   "m": [
+    10,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "n": "Flash",
+   "t": "image",
+   "s": "",
+   "a": "fill",
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "sz": [
+    0,
+    0
+   ],
+   "c": "#00000000",
+   "on": true,
+   "preserve": false,
+   "cover": false,
+   "rot": 0
+  }
+ ]
+}
