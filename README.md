@@ -5,17 +5,17 @@ The whole browser game rebuilt as a Unity project. It has the title screen, the 
 ## Open it
 
 1. Unzip this folder somewhere, for example `Documents/Unity/RatFeast`.
-2. In **Unity Hub** choose **Add → Add project from disk** and pick the `RatFeast` folder (the one with `Assets`, `Packages` and `ProjectSettings` in it).
-3. Open it with **Unity 6.3 LTS (6000.3.2f1)**. Newer Unity 6 versions work too.
-4. **The first open builds everything.** A progress bar shows "Rat Feast: building models", then "building scenes". It makes about 350 prefabs and 6 scenes, which can take several minutes. When it's done, `00_Title` opens by itself.
-5. Press **Play**.
+2. In **Unity Hub** choose **Add → Add project from disk** and pick the `RatFeast` folder (the one with `Assets`, `Packages` and `ProjectSettings` in it). This is the remade build to clarify and had to be re-added to Unity as a project after it got corrupted via adding a new package. This version erases the old version entirely, with the old package.
+4. Open it with **Unity 6.3 LTS (6000.3.2f1)**. Newer Unity 6 versions work too.
+5. **The first open builds everything.** A progress bar shows "Rat Feast: building models", then "building scenes". It makes about 350 prefabs and 6 scenes, which can take several minutes. When it's done, `00_Title` opens by itself.
+6. Press **Play**.
 
 If Unity shows a box about "Active Input Handling", click OK, then close and reopen Unity once.
 If the build didn't run (or you want a fresh one), use the menu **Rat Feast → Build Everything**.
 
 ## What's in each scene
 
-Open any scene in `Assets/RatFeast/Scenes` and everything is already there, without pressing Play. The world is shown **10 times bigger** than the browser game (Ruby is about 75 cm tall), so it's easy to fly around in the Scene view.
+Open any scene in `Assets/RatFeast/Scenes` and everything is already there, without pressing Play. The world is shown **10 times bigger** than the browser game (Ruby is about 75 cm tall), so it's easy to fly around in the Scene view. Broweser game is on itchio with the orignal copy and test that crashed.
 
 ```
 World (x10)
